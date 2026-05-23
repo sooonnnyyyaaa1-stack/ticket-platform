@@ -19,9 +19,9 @@ function Footer() {
                         Найзручніша платформа для купівлі квитків на концерти, кіно та вистави України.
                     </p>
                     <div style={styles.socials}>
-                        <a href="#" style={styles.socialIcon}><FaInstagram size={20} /></a>
-                        <a href="#" style={styles.socialIcon}><FaTelegram size={20} /></a>
-                        <a href="#" style={styles.socialIcon}><FaFacebook size={20} /></a>
+                        <span style={styles.socialIcon}><FaInstagram size={20} /></span>
+                        <span style={styles.socialIcon}><FaTelegram size={20} /></span>
+                        <span style={styles.socialIcon}><FaFacebook size={20} /></span>
                     </div>
                 </div>
 
